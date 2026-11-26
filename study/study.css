@@ -1,0 +1,16 @@
+* { box-sizing: border-box }
+:root { color-scheme: light dark; --paper:#f8fbf8; --text:#172b23; --muted:#395348; --link:#086553; --line:#b1c9bd; --panel:#e9f4ee }
+body { margin:0; font: 1.0625rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color:var(--text); background:var(--paper) }
+main { max-width:52rem; margin:0 auto; padding:1.25rem 1.15rem 4rem }
+h1 { font-size:clamp(2rem,8vw,3rem); line-height:1.1; margin:1rem 0 }
+h2 { font-size:1.35rem; line-height:1.25; margin:0 0 .5rem }
+p,li { margin:.5rem 0 }
+section { border-top:1px solid var(--line); margin:1.75rem 0; padding:1.1rem 0 0 }
+nav { display:flex; flex-wrap:wrap; align-items:center; gap:.25rem 1rem }
+nav a { display:inline-flex; min-height:44px; align-items:center }
+li a { display:inline-flex; min-height:44px; align-items:center }
+a { color:var(--link); text-underline-offset:.18em; overflow-wrap:anywhere }
+a:focus-visible { outline:.18rem solid var(--link); outline-offset:.15rem; border-radius:.12rem }
+.callout { background:var(--panel); padding:.8rem 1rem; border-radius:.5rem; border-left:4px solid var(--link) }
+footer { margin-top:2rem; color:var(--muted) }
+@media (prefers-color-scheme: dark) { :root { --paper:#101b18; --text:#eef7f0; --muted:#bfd2c8; --link:#82e3ba; --line:#597568; --panel:#1c3229 } }
